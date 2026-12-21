@@ -3,13 +3,29 @@
     <channel>
         <title>Voicer</title>
         <item>
+            <title>0.1.51</title>
+            <pubDate>Mon, 21 Dec 2026 20:10:43 +0400</pubDate>
+            <sparkle:version>52</sparkle:version>
+            <sparkle:shortVersionString>0.1.51</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.51/Voicer-0.1.51.zip" length="7978060" type="application/octet-stream" sparkle:edSignature="hMZsyfA6AN4zwBerjU0LRT31JBJ8RNJpjfWTHtSy8Gf5m/13vic3eYgVusCKfOg5K0T10MTrrZuqNCaWQVB6AA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.51/Voicer.Dev52-51.delta" sparkle:deltaFrom="51" length="145526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7RyMuZY7DTXhAkmala12ulT7G7hqaKDX7JQfQGbaD/pcEpGSM+MJjqYoYhXsug3+qvkEnq7s91Tp6hjIFxa/AA=="/>
+                <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.51/Voicer.Dev52-50.delta" sparkle:deltaFrom="50" length="142926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CbrQRFMkYt0w3pHHtIGl1rzI/sGSLH14h7ST23ma6OmFAWAW1qo2rwjpuTRVMOkCh/JSM3Q7fU+ae0rBRIdSAQ=="/>
+                <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.51/Voicer.Dev52-49.delta" sparkle:deltaFrom="49" length="159078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qx80dXh9Xt8XaWcmJaeJZT/vKX4BEL+/lTN2M/y22PGuVE6FOJOrYBi3qPS8LzS9BTJp+dttiZ9Wq7i1OWLGBw=="/>
+                <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.51/Voicer.Dev52-48.delta" sparkle:deltaFrom="48" length="160862" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NdQY40LGiDtD8pBWkF3ysolwMf74pLv5nVCY0Sbcz78nhdX4SAx3QiYDh95wXdXbYmQvlPKNGl44rZPZwYR/BQ=="/>
+                <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.51/Voicer.Dev52-47.delta" sparkle:deltaFrom="47" length="195218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MXT8aU2PohEx2OJlUQxNpZ3e2nafd/tzU6K4MG3PBEWxc812OA4LCQ10VwBBRW1Opf4A5disAZt3duBQi/f+Ag=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.50</title>
             <pubDate>Mon, 21 Dec 2026 17:57:30 +0400</pubDate>
             <sparkle:version>51</sparkle:version>
             <sparkle:shortVersionString>0.1.50</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.50/Voicer-0.1.50.zip" length="7972390" type="application/octet-stream" sparkle:edSignature="EDIjZEoNXMmmbnShZ4OUGXEGf1/T346NBtzw9s0O0KPyFoRv2HIKYMVGjaM53xV4UwL7T8Rpic/8dXvPnKLqAQ=="/>
+            <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.51/Voicer-0.1.50.zip" length="7972390" type="application/octet-stream" sparkle:edSignature="EDIjZEoNXMmmbnShZ4OUGXEGf1/T346NBtzw9s0O0KPyFoRv2HIKYMVGjaM53xV4UwL7T8Rpic/8dXvPnKLqAQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.50/Voicer.Dev51-50.delta" sparkle:deltaFrom="50" length="80354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="As3wed1izr7dUsu3TwE+o/y3DLj/RjfqbfOuLmF8024YDpCS8HG1bNhzahge4NtRtzfYIz634fZTQgNCU/GbCg=="/>
                 <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.50/Voicer.Dev51-49.delta" sparkle:deltaFrom="49" length="130950" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="n/xeJv7QBwf+XpZfbHBUFyh3SM+9BMe9ivmpuEPkQ3NORZdEUe/5Q6IjlFeWE87kJx7IN3e/EaM6q3oScbbgCA=="/>
@@ -25,29 +41,13 @@
             <sparkle:shortVersionString>0.1.49</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.50/Voicer-0.1.49.zip" length="7971909" type="application/octet-stream" sparkle:edSignature="rJzG+AFKHLkjq2UVkGXuFSQ17e8GQz06O0+ldEqGyPqg4n2LCCnHsSDh06JL+7RAxwVA7xk2lz3HVARp9s4SBg=="/>
+            <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.51/Voicer-0.1.49.zip" length="7971909" type="application/octet-stream" sparkle:edSignature="rJzG+AFKHLkjq2UVkGXuFSQ17e8GQz06O0+ldEqGyPqg4n2LCCnHsSDh06JL+7RAxwVA7xk2lz3HVARp9s4SBg=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.49/Voicer.Dev50-49.delta" sparkle:deltaFrom="49" length="123946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zr2ot8vJprTBI2lFlkDrYGWYwd31+B++OWHQDHYJb//tn031taoejyH4vHjzghivM2jW9tI2gn/GWIQqNkrVCA=="/>
                 <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.49/Voicer.Dev50-48.delta" sparkle:deltaFrom="48" length="124038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wBlqJY4FYQqQOgo9I7mTwnUqklr34sSRl4BVqXeuvE1jrEaLBzYsN/h+Ok5DxNOosHyhjC+kaLog3eihNZ5zBg=="/>
                 <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.49/Voicer.Dev50-47.delta" sparkle:deltaFrom="47" length="191398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9cx3AL6NVRRAErfQSTCJnANGiFTtOtVWRtOMIrUqwD9LfynzckQBnWyGDFD/YURsQAivkrisjvgnMuBdRpgDAQ=="/>
                 <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.49/Voicer.Dev50-45.delta" sparkle:deltaFrom="45" length="250190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rdmIAsvtMAo3c+0ispLSPII/LyvFdO9JK2V39XQRu1zbqFnylB5oXqrh9peL/sgOSQZP3egCtMg1axjCckmDCg=="/>
                 <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.49/Voicer.Dev50-44.delta" sparkle:deltaFrom="44" length="251390" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="arueTc9ffxgCR4ck1zBdszcKll4wML7rIjK+lyTZcMmNtg2dR28qSOBoV7zVieYc3ky0e1mKQI7IGZu6amlNCA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.48</title>
-            <pubDate>Mon, 21 Dec 2026 15:20:12 +0400</pubDate>
-            <sparkle:version>49</sparkle:version>
-            <sparkle:shortVersionString>0.1.48</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.50/Voicer-0.1.48.zip" length="7969318" type="application/octet-stream" sparkle:edSignature="EZYg6T++b70wXl9z0qZoAHeGijJRYXHNAiBMv5pQfonBErTuMoMdZ/ThAxKBFAfm2IJNfTH1fPIMqlOEAF7hAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.48/Voicer.Dev49-48.delta" sparkle:deltaFrom="48" length="141290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Otb9rqBHZPqXqJ65BGemIXP1qenTkpv5Bcs2psNSU2Rdd/P8N1vO8r/BoJklcoMjueTZi+60qCmFWkNr7mLDBw=="/>
-                <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.48/Voicer.Dev49-47.delta" sparkle:deltaFrom="47" length="190646" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Bh9SdNigz1m1L5Z294/mPRtQXV0W3o0RZYZvWGttsXY4vnR/2bQ9Vk2v/T44ua2SgvvSih6kdtnvQ27PWToSDw=="/>
-                <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.48/Voicer.Dev49-45.delta" sparkle:deltaFrom="45" length="247798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iiyZC/gTs7W7HSIDY5f4bXpd1Kq4bxCynvEtnmmvmMVAtjrKTCjALcan2Siy0Q4HGNRDE9wPtyDdHfPQPQp1DA=="/>
-                <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.48/Voicer.Dev49-44.delta" sparkle:deltaFrom="44" length="251438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JJ/cE6CbCGgbKqtlFVMgDFt7F0k9Z+DfzFaiVFMWn10Vd2aiiHNAlFpnlGnrV373ZnQeKS4ADWjqKdHPsNyMAw=="/>
-                <enclosure url="https://github.com/halinskiy/voicer-updates/releases/download/v0.1.48/Voicer.Dev49-43.delta" sparkle:deltaFrom="43" length="259338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fnp/JldF6Y7jM2f96YvddSAN+RuTzpghkjUJvZM7uFqALPol4GYQW40GcQFY1vZx4gwpK6VfPYwZPBRD2bhMBg=="/>
             </sparkle:deltas>
         </item>
     </channel>
